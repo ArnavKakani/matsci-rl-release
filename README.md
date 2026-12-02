@@ -1,5 +1,11 @@
 # Find the Holes
 
+> **This repository is no longer the main one.** It was the code kit released with the Lifelong Agents @ AIAS+ 2026
+> version of the paper. The main public repository is now
+> **[nikhilesh-s/halide-mord](https://github.com/nikhilesh-s/halide-mord)**: it has this same `steps/` pipeline plus the
+> full research record (run logs, result tables, DFT outputs and paper sources). If you are looking into our code, please
+> use halide-mord. This repository stays up so the link in the Lifelong paper keeps working.
+
 Code for auditing thermodynamic-stability rewards: does your materials optimizer find stable crystals, or just the holes in its own scorecard?
 
 Generative models for materials are usually rewarded for making crystals that look stable. A machine-learned potential
